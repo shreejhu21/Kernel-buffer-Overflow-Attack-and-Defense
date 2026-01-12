@@ -1,0 +1,21 @@
+# Binary files
+*.o
+*.ko
+*.mod.c
+*.mod
+*.symvers
+*.order
+.tmp_versions/
+
+# Executables
+real_exploit
+real_exploit_with_shell
+privilege_checker
+test_attack_blocked
+check_defense_stats
+*.exe
+
+# Misc
+.DS_Store
+*.swp
+*.bak
