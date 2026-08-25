@@ -98,6 +98,4 @@ For a deep dive into the technical implementation, please refer to the documents
 
 ---
 
-## ⚖️ License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details (if provided).
